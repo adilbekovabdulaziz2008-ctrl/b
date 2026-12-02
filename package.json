@@ -1,0 +1,25 @@
+{
+  "name": "rajabov-sirojiddin-card",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Digital business card for Rajabov Sirojiddin — static, two pages, no backend.",
+  "scripts": {
+    "images": "node scripts/process-portrait.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "vite": "^6.4.6"
+  },
+  "allowScripts": {
+    "sharp@0.34.5": true,
+    "esbuild@0.25.12": true
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0"
+  }
+}

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Raqamli vizitka — Rajabov Sirojiddin</title>
+    <meta name="description" content="Rajabov Sirojiddin bilan bogʻlanish: telefon, Telegram va Instagram." />
+    <meta name="theme-color" content="#08090B" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="{{url}}/contact.html" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="uz_UZ" />
+    <meta property="og:title" content="Raqamli vizitka — Rajabov Sirojiddin" />
+    <meta property="og:description" content="Telefon · Telegram · Instagram" />
+    <meta property="og:url" content="{{url}}/contact.html" />
+    <meta property="og:image" content="{{url}}/img/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>document.documentElement.classList.add("js");</script>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body class="page page--card">
+    <a class="skip" href="#vizitka">Vizitkaga oʻtish</a>
+
+    <div class="atmos" aria-hidden="true">
+      <span class="glow glow--red"></span>
+      <span class="glow glow--orange"></span>
+      <span class="glow glow--ember"></span>
+    </div>
+
+    <header class="top">
+      <a class="brand" href="./" aria-label="Rajabov Sirojiddin — bosh sahifa">
+        <span class="brand__mark">R<i>S</i></span>
+        <span class="brand__name">Rajabov<br />Sirojiddin</span>
+      </a>
+      <nav class="top__nav" aria-label="Asosiy menyu">
+        <a href="./">Bosh sahifa</a>
+        <a href="./contact.html" aria-current="page">Vizitka</a>
+      </nav>
+      <a class="btn btn--pill top__cta" href="{{phone.tel}}">Qoʻngʻiroq <span aria-hidden="true">↗</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span>Menyu</span><i aria-hidden="true"></i></button>
+    </header>
+
+    <div class="menu" id="menu" hidden>
+      <nav aria-label="Mobil menyu">
+        <a href="./"><small>01</small>Bosh sahifa</a>
+        <a href="./contact.html" aria-current="page"><small>02</small>Vizitka</a>
+      </nav>
+      <div class="menu__foot">
+        <a href="{{phone.tel}}">{{phone.display}}</a>
+        <a href="{{telegram.url}}" target="_blank" rel="noopener noreferrer">{{telegram.label}}</a>
+        <a href="{{instagram.url}}" target="_blank" rel="noopener noreferrer">{{instagram.label}}</a>
+      </div>
+    </div>
+
+    <main class="vcard" id="vizitka">
+      <figure class="vcard__media" data-parallax>
+        <picture>
+          <source type="image/avif" srcset="/img/card-480.avif 480w, /img/card-800.avif 800w" sizes="(min-width: 860px) 46vw, 100vw" />
+          <source type="image/webp" srcset="/img/card-480.webp 480w, /img/card-800.webp 800w" sizes="(min-width: 860px) 46vw, 100vw" />
+          <img src="/img/card-800.jpg" width="800" height="1000" alt="Rajabov Sirojiddin portreti" decoding="async" />
+        </picture>
+        <span class="grade" aria-hidden="true"></span>
+        <figcaption class="vcard__caption" aria-hidden="true">
+          <span class="vcard__caption-a">RAJABOV</span>
+          <span class="vcard__caption-b">Sirojiddin</span>
+        </figcaption>
+      </figure>
+
+      <article class="card" aria-labelledby="card-name">
+        <header class="card__head">
+          <p class="eyebrow"><span>02</span> Raqamli vizitka</p>
+          <span class="card__avatar" aria-hidden="true">
+            <picture>
+              <source type="image/webp" srcset="/img/avatar-160.webp" />
+              <img src="/img/avatar-160.jpg" width="160" height="160" alt="" decoding="async" />
+            </picture>
+          </span>
+        </header>
+
+        <h1 class="card__name" id="card-name">
+          <span class="ln"><span>Rajabov</span></span>
+          <span class="ln"><span><em>Sirojiddin</em></span></span>
+        </h1>
+        <p class="card__lede">Men bilan bogʻlanish uchun qulay yoʻlni tanlang.</p>
+
+        <dl class="details">
+          <div>
+            <dt>Telefon</dt>
+            <dd>
+              <a href="{{phone.tel}}">{{phone.display}}</a>
+              <button class="copy" type="button" data-copy="{{phone.display}}" aria-label="Telefon raqamini nusxalash">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" /><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></svg>
+                Nusxa
+              </button>
+            </dd>
+          </div>
+          <div>
+            <dt>Telegram</dt>
+            <dd><a href="{{telegram.url}}" target="_blank" rel="noopener noreferrer">{{telegram.label}}</a></dd>
+          </div>
+          <div>
+            <dt>Instagram</dt>
+            <dd><a href="{{instagram.url}}" target="_blank" rel="noopener noreferrer">{{instagram.label}}</a></dd>
+          </div>
+        </dl>
+
+        <div class="actions">
+          <a class="action action--primary" href="{{phone.tel}}" style="--i: 0">
+            <span class="action__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h3.5l1.8 4.6-2.3 1.5a11.5 11.5 0 0 0 6.9 6.9l1.5-2.3L21 15.5V19a2 2 0 0 1-2 2A17.5 17.5 0 0 1 3 5a2 2 0 0 1 2-2Z" /></svg></span>
+            <span class="action__text"><b>Telefon qilish</b><small>{{phone.display}}</small></span>
+            <span class="action__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="action" href="{{telegram.url}}" target="_blank" rel="noopener noreferrer" style="--i: 1">
+            <span class="action__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.5 3.6 2.9 10.8c-.9.4-.9 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.9.8 1.4.4l2.6-2.2 5 3.7c.6.4 1.4.1 1.6-.6L22.9 4.8c.2-.9-.6-1.6-1.4-1.2Z" /><path d="m7.6 13.8 10-6.3-7.6 7.6-.6 4.5" /></svg></span>
+            <span class="action__text"><b>Telegram</b><small>{{telegram.label}}</small></span>
+            <span class="action__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="action" href="{{instagram.url}}" target="_blank" rel="noopener noreferrer" style="--i: 2">
+            <span class="action__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.4" cy="6.6" r="1" class="dot" /></svg></span>
+            <span class="action__text"><b>Instagram</b><small>{{instagram.label}}</small></span>
+            <span class="action__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <footer class="card__foot">
+          <a class="link" href="./rajabov-sirojiddin.vcf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
+            Kontaktni saqlash
+          </a>
+          <a class="link" href="./">← Bosh sahifa</a>
+        </footer>
+      </article>
+    </main>
+
+    <section class="ig" aria-labelledby="ig-title">
+      <div class="ig__panel" data-reveal>
+        <header class="ig__head">
+          <a class="ig__avatar" href="{{instagram.url}}" target="_blank" rel="noopener noreferrer" aria-label="Instagram profilini ochish">
+            <picture>
+              <source type="image/webp" srcset="/img/avatar-320.webp" />
+              <img src="/img/avatar-320.jpg" width="320" height="320" alt="Rajabov Sirojiddin — Instagram profil rasmi" loading="lazy" decoding="async" />
+            </picture>
+          </a>
+          <div class="ig__id">
+            <p class="eyebrow"><span>03</span> Instagram profili</p>
+            <h2 class="ig__handle" id="ig-title">{{instagram.handle}}</h2>
+            <p class="ig__name">{{instagram.name}}</p>
+            <ul class="ig__stats" role="list">
+              <li><b>{{instagram.posts}}</b> post</li>
+              <li><b>{{instagram.followers}}</b> obunachi</li>
+              <li><b>{{instagram.following}}</b> obuna</li>
+            </ul>
+            <p class="ig__bio"><em>“{{instagram.bio}}”</em></p>
+          </div>
+          <a class="btn btn--fire ig__follow" href="{{instagram.url}}" target="_blank" rel="noopener noreferrer">
+            Instagramda kuzatish <span class="btn__arrow" aria-hidden="true">↗</span>
+          </a>
+        </header>
+
+        <p class="ig__label">Soʻnggi postlar</p>
+        <ul class="ig__grid" role="list">
+          <li>
+            <a class="ig__post" href="{{instagram.url}}" target="_blank" rel="noopener noreferrer" aria-label="Instagramdagi post: kechki do‘kon vitrinasi">
+              <picture><source type="image/webp" srcset="/img/post-1.webp" /><img src="/img/post-1.jpg" width="349" height="466" alt="" loading="lazy" decoding="async" /></picture>
+            </a>
+          </li>
+          <li>
+            <a class="ig__post" href="{{instagram.url}}" target="_blank" rel="noopener noreferrer" aria-label="Instagramdagi post: kafe stoli">
+              <picture><source type="image/webp" srcset="/img/post-2.webp" /><img src="/img/post-2.jpg" width="349" height="466" alt="" loading="lazy" decoding="async" /></picture>
+            </a>
+          </li>
+          <li>
+            <a class="ig__post" href="{{instagram.url}}" target="_blank" rel="noopener noreferrer" aria-label="Instagramdagi post: qizil papka va ruchka">
+              <picture><source type="image/webp" srcset="/img/post-3.webp" /><img src="/img/post-3.jpg" width="349" height="466" alt="" loading="lazy" decoding="async" /></picture>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>© <span data-year>2026</span> Rajabov Sirojiddin</span>
+      <span>Barcha huquqlar himoyalangan</span>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <div class="curtain" aria-hidden="true"></div>
+  </body>
+</html>
